@@ -1,7 +1,10 @@
 # credit-limit-info
 
 Pagine pubbliche di **Credit Limit · Night Audit** (app per Windows sul Microsoft Store),
-pubblicate con GitHub Pages:
+pubblicate con GitHub Pages.
+
+Pagina dello Store: https://apps.microsoft.com/detail/9PCN72T5KCKF
+
 
 - `index.html`: presentazione dell'app
 - `privacy.html`: informativa sulla privacy (italiano e inglese), indicata nel Partner Center
