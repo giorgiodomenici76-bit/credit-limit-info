@@ -7,6 +7,6 @@ Pagina dello Store: https://apps.microsoft.com/detail/9PCN72T5KCKF
 
 
 - `index.html`: presentazione dell'app
-- `privacy.html`: informativa sulla privacy (italiano e inglese), indicata nel Partner Center
+- `privacy.html`: informativa sulla privacy (italiano, inglese e francese), indicata nel Partner Center
 
 Il codice dell'app non è qui.
